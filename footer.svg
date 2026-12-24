@@ -1,1 +1,35 @@
 
+<svg width="1200" height="110" viewBox="0 0 1200 110" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#080D1B"/>
+      <stop offset="50%" stop-color="#18264B"/>
+      <stop offset="100%" stop-color="#25134A"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#3478F6"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="110" fill="url(#bg)"/>
+
+  <path d="M0 20 Q300 100 600 30 T1200 55"
+        fill="none" stroke="#648FFF" stroke-width="2" opacity=".5"/>
+
+  <path d="M0 35 Q300 115 600 45 T1200 70"
+        fill="none" stroke="#A78BFA" stroke-width="1" opacity=".4"/>
+
+  <text x="55" y="77" fill="#DCE7FF"
+        font-family="monospace" font-size="15" letter-spacing="2">
+    ERMIAS NIGUSSIE
+  </text>
+
+  <text x="1145" y="77" text-anchor="end"
+        fill="#A8B9DB" font-family="Arial"
+        font-size="13">
+    ENGINEERING · INNOVATION · TECHNOLOGY
+  </text>
+
+  <path d="M55 91 H1145" stroke="url(#accent)" opacity=".7"/>
+</svg>
