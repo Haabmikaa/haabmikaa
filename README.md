@@ -10,11 +10,19 @@
 
 Building purposeful software, engineering practical solutions, and exploring the intersection of intelligent systems and modern application development.
 
-<p align="left">
-  <a href="https://github.com/Haabmikaa">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/ermias-nigussie-30260b352/">LinkedIn</a> ·
-  <a href="https://ermias-dev.vercel.app/">Portfolio</a>
+
+<p align="center">
+  <a href="https://github.com/Haabmikaa">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ermias-nigussie-30260b352/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://ermias-dev.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-6C4CE3?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
 </p>
+
 
 ---
 
