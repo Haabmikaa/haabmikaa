@@ -55,7 +55,7 @@ I value clean architecture, thoughtful engineering, continuous learning, and tra
 
 Tourism and destination platform showcasing Bale National Park through an immersive digital experience.
 
-[Explore Projects](https://bale-tg.vercel.app)
+[Explore Projects](https://balemount-tg.vercel.app/en)
 
 ---
 
