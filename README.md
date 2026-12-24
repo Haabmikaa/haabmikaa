@@ -150,3 +150,6 @@ Interested in meaningful collaborations, innovative projects, and opportunities 
 <p align="center">
   <sub>ERMIAS NIGUSSIE | ENGINEERING · INNOVATION · TECHNOLOGY</sub>
 </p>
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Ermias Nigussie Footer"/>
+</p>
