@@ -155,5 +155,9 @@ Interested in meaningful collaborations, innovative projects, and opportunities 
   <sub>ERMIAS NIGUSSIE | ENGINEERING · INNOVATION · TECHNOLOGY</sub>
 </p>
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Ermias Nigussie Footer"/>
+  <img
+    src="https://raw.githubusercontent.com/Haabmikaa/Haabmikaa/main/footer.svg"
+    width="100%"
+    alt="Ermias Nigussie Footer"
+  />
 </p>
