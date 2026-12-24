@@ -5,7 +5,11 @@
 
 Building purposeful software, engineering practical solutions, and exploring the intersection of intelligent systems and modern application development.
 
-[GitHub](https://github.com/Haabmikaa) · [Repositories](https://github.com/Haabmikaa?tab=repositories)
+<p align="left">
+  <a href="https://github.com/Haabmikaa">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/ermias-nigussie-30260b352/">LinkedIn</a> ·
+  <a href="https://ermias-dev.vercel.app/">Portfolio</a>
+</p>
 
 ---
 
@@ -73,8 +77,8 @@ Developing practical applications and exploring backend systems, programming fun
 ## GITHUB ANALYTICS
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Haabmikaa&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haabmikaa&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Haabmikaa&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&cache_seconds=1800" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haabmikaa&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&cache_seconds=1800" />
 </p>
 
 <p align="center">
@@ -129,6 +133,12 @@ Interested in meaningful collaborations, innovative projects, and opportunities 
 <p align="center">
   <a href="https://github.com/Haabmikaa">
     <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ermias-nigussie-30260b352/">
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://ermias-dev.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
 
