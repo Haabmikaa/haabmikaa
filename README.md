@@ -6,8 +6,6 @@
   />
 </p>
 
-# ERMIAS NIGUSSIE
-
 ### COMPUTER SCIENCE & ENGINEERING | SOFTWARE DEVELOPER | AI/ML ENTHUSIAST
 
 Building purposeful software, engineering practical solutions, and exploring the intersection of intelligent systems and modern application development.
