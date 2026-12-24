@@ -1,61 +1,87 @@
+# ERMIAS NIGUSSIE
 
-<h1 align="center">Hi 👋, I'm Ermias Nigussie</h1>
+**COMPUTER SCIENCE & ENGINEERING · SOFTWARE DEVELOPER · AI/ML ENTHUSIAST**
 
-<h3 align="center">Computer Science & Engineering Student | Full-Stack & Mobile App Developer | AI/ML Enthusiast</h3>
+Building software with purpose, engineering solutions through code, and exploring the intersection of intelligent systems and modern application development.
+
+[GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](YOUR_LINKEDIN_URL) · [Portfolio](YOUR_PORTFOLIO_URL)
+
+---
+
+### PROFILE
+
+I am a Computer Science and Engineering student focused on software development, mobile technologies, and artificial intelligence.
+
+My interests lie in designing and developing practical digital products, from intuitive mobile experiences to scalable web applications and intelligent software systems.
+
+I value clean architecture, thoughtful engineering, continuous learning, and turning ideas into functional products.
+
+### TECHNICAL EXPERTISE
+
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,dart" />
+</p>
+
+**Frameworks & Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,react,html,css" />
+</p>
+
+**Tools & Environment**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+</p>
+
+### SELECTED WORK
+
+**01 — BALE WILD**
+
+Tourism and destination platform focused on showcasing Bale National Park through an immersive digital experience.
+
+**02 — MOBILE APPLICATION DEVELOPMENT**
+
+Exploring cross-platform mobile development with Flutter and Dart, with an emphasis on functional and user-focused applications.
+
+**03 — SOFTWARE ENGINEERING PROJECTS**
+
+Developing practical applications and exploring backend systems, programming fundamentals, and modern software architecture.
+
+---
+
+### GITHUB ANALYTICS
 
 <p align="center">
-  Building modern applications and exploring intelligent technologies.
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9" />
+</p>
+
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" />
 </p>
 
 ---
 
-### 👨‍💻 About Me
+### CURRENT DIRECTION
 
-- 🎓 Computer Science and Engineering student.
-- 📱 Interested in Mobile Application Development.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🌱 Learning and building real-world projects.
-- 💡 Interested in creating useful, innovative software.
-- 🌍 Based in Ethiopia.
+- Advancing my knowledge of AI and Machine Learning.
+- Building modern web and cross-platform mobile applications.
+- Strengthening software architecture and engineering practices.
+- Turning academic knowledge into practical software projects.
 
-### 🛠️ Languages and Tools
+---
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,dart,flutter,react,nodejs,html,css,git,github,vscode" />
-</p>
+### CONNECT
 
-### 📊 GitHub Statistics
+**Open to collaboration, interesting engineering challenges, and opportunities to build meaningful technology.**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" height="165" />
-</p>
-
-### 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight" />
-</p>
-
-### 🚀 Featured Projects
-
-- 🌲 **Bale Wild** – Tourism website project.
-- 📚 **Book Library** – Library management project.
-- 💻 **Other Projects** – Explore my repositories below.
-
-### 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+[GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:YOUR_EMAIL)
 
 ---
 
 <p align="center">
-  Thanks for visiting my profile! ⭐
+  <sub>ERMIAS NIGUSSIE · SOFTWARE ENGINEERING & TECHNOLOGY</sub>
 </p>
