@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Ermias Nigussie Header"/>
+  <img
+    src="https://raw.githubusercontent.com/Haabmikaa/Haabmikaa/main/header.svg"
+    width="100%"
+    alt="Ermias Nigussie Header"
+  />
 </p>
 
 # ERMIAS NIGUSSIE
