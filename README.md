@@ -1,32 +1,23 @@
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Haabmikaa/Haabmikaa/main/assets/header.svg"
-    width="100%"
-    alt="Ermias Nigussie - Header"
-  />
+  <img src="https://raw.githubusercontent.com/Haabmikaa/Haabmikaa/main/header.svg" width="100%" alt="Ermias Nigussie Header"/>
 </p>
 
-<h1 align="center">ERMIAS NIGUSSIE</h1>
-
-<h3 align="center">
-  COMPUTER SCIENCE & ENGINEERING | SOFTWARE DEVELOPER | AI/ML ENTHUSIAST
-</h3>
+<h3 align="center">COMPUTER SCIENCE & ENGINEERING | SOFTWARE DEVELOPER | AI/ML ENTHUSIAST</h3>
 
 <p align="center">
-  Building purposeful software, engineering practical solutions, and exploring
-  the intersection of intelligent systems and modern application development.
+  Building purposeful software, engineering practical solutions, and exploring the intersection of intelligent systems and modern application development.
 </p>
 
 <p align="center">
   <a href="https://github.com/Haabmikaa">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://www.linkedin.com/in/ermias-nigussie-30260b352/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://ermias-dev.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-7040C9?style=for-the-badge&logo=vercel&logoColor=white" />
+  <a href="https://ermias-dev.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-7040C9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
 
@@ -42,7 +33,7 @@ I value clean architecture, thoughtful engineering, continuous learning, and tra
 
 ---
 
-## TECHNICAL EXPERTISE
+## TECHNICAL EXPERTISE & SELECTED WORK
 
 <table width="100%">
 <tr>
@@ -50,100 +41,59 @@ I value clean architecture, thoughtful engineering, continuous learning, and tra
 
 <h3>PROGRAMMING LANGUAGES</h3>
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,dart&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,dart&theme=dark" alt="Programming Languages"/>
 
 <h3>FRAMEWORKS & DEVELOPMENT</h3>
 
-<img src="https://skillicons.dev/icons?i=flutter,react,html,css&theme=dark" />
-
-</td>
-<td width="50%" valign="top">
+<img src="https://skillicons.dev/icons?i=flutter,react,html,css&theme=dark" alt="Frameworks and Development"/>
 
 <h3>TOOLS & ENVIRONMENT</h3>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
-
-<h3>AREAS OF INTEREST</h3>
-
-- Full-Stack Development
-- Mobile Application Development
-- Artificial Intelligence
-- Machine Learning
-- Software Engineering
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Development Tools"/>
 
 </td>
-</tr>
-</table>
 
----
-
-## SELECTED PROJECTS
-
-<table width="100%">
-<tr>
 <td width="50%" valign="top">
 
-<h3>01 / BALEMOUNT TG</h3>
+<h3>SELECTED PROJECTS</h3>
 
-A digital tourism guide designed to showcase destinations and experiences in the Bale region through an engaging digital platform.
+<b>01 / BALEMOUNT TG</b>
+
+A digital Bale tourism guide designed to showcase destinations and provide visitors with an engaging way to explore the Bale region.
 
 <p>
 <a href="https://balemount-tg.vercel.app/en">
-<img src="https://img.shields.io/badge/LIVE_DEMO-238636?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Project"/>
 </a>
 </p>
 
-</td>
-<td width="50%" valign="top">
+<hr/>
 
-<h3>02 / BALE WILD</h3>
+<b>02 / MOBILE APPLICATION DEVELOPMENT</b>
 
-A tourism and destination platform focused on showcasing Bale National Park through an immersive digital experience.
+Cross-platform application development using Flutter and Dart, with a focus on functionality and user experience.
 
 <p>
 <a href="https://github.com/Haabmikaa?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_PROJECTS-161B22?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECTS-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
 </a>
 </p>
 
-</td>
-</tr>
+<hr/>
 
-<tr>
-<td width="50%" valign="top">
+<b>03 / SOFTWARE ENGINEERING</b>
 
-<h3>03 / BOOK LIBRARY</h3>
-
-A library management project focused on organizing and managing book collections.
+Developing practical applications and exploring backend systems, programming fundamentals, and modern software architecture.
 
 <p>
 <a href="https://github.com/Haabmikaa?tab=repositories">
-<img src="https://img.shields.io/badge/SOURCE_CODE-161B22?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>04 / SOFTWARE DEVELOPMENT</h3>
-
-Exploring practical software solutions, backend development, programming fundamentals, and modern application architecture.
-
-<p>
-<a href="https://github.com/Haabmikaa?tab=repositories">
-<img src="https://img.shields.io/badge/ALL_REPOSITORIES-161B22?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
 </a>
 </p>
 
 </td>
 </tr>
 </table>
-
-<p align="center">
-  <a href="https://github.com/Haabmikaa?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-161B22?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
 
 ---
 
@@ -151,27 +101,79 @@ Exploring practical software solutions, backend development, programming fundame
 
 <p align="center">
   <a href="https://github.com/Haabmikaa">
-    <img
-      width="49%"
-      src="https://github-readme-stats.vercel.app/api?username=Haabmikaa&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&cache_seconds=86400"
-      alt="GitHub Statistics"
-    />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Haabmikaa&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&cache_seconds=86400" alt="GitHub Statistics"/>
   </a>
   <a href="https://github.com/Haabmikaa">
-    <img
-      width="49%"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haabmikaa&layout=compact&langs_count=6&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&cache_seconds=86400"
-      alt="Most Used Programming Languages"
-    />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haabmikaa&layout=compact&langs_count=6&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&cache_seconds=86400" alt="Most Used Programming Languages"/>
   </a>
 </p>
 
 <p align="center">
-  <img
-    width="75%"
-    src="https://streak-stats.demolab.com?user=Haabmikaa&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E"
-    alt="GitHub Contribution Streak"
-  />
+  <img width="75%" src="https://streak-stats.demolab.com?user=Haabmikaa&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Contribution Streak"/>
+</p>
+
+---
+
+## FEATURED PROJECTS
+
+<table width="100%">
+<thead>
+<tr>
+<th width="22%">PROJECT</th>
+<th width="53%">OVERVIEW</th>
+<th width="25%">ACCESS</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td valign="top">
+<strong>01 / BALEMOUNT TG</strong>
+</td>
+<td valign="top">
+A digital Bale tourism guide designed to showcase destinations and provide visitors with an engaging way to explore the Bale region.
+</td>
+<td valign="middle">
+<a href="https://balemount-tg.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
+</a>
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+<strong>02 / BALE WILD</strong>
+</td>
+<td valign="top">
+A tourism and destination platform focused on showcasing Bale National Park through an immersive digital experience.
+</td>
+<td valign="middle">
+<a href="https://ermias-dev.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-7040C9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+<strong>03 / BOOK LIBRARY</strong>
+</td>
+<td valign="top">
+A library management project focused on organizing and managing book collections.
+</td>
+<td valign="middle">
+<a href="https://github.com/Haabmikaa?tab=repositories">
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p align="center">
+  <a href="https://github.com/Haabmikaa?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Projects"/>
+  </a>
 </p>
 
 ---
@@ -195,6 +197,7 @@ Building cross-platform applications with Flutter and Dart, focusing on function
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -221,13 +224,13 @@ Interested in meaningful collaborations, innovative projects, and opportunities 
 
 <p align="center">
   <a href="https://github.com/Haabmikaa">
-    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://www.linkedin.com/in/ermias-nigussie-30260b352/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://ermias-dev.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-7040C9?style=for-the-badge&logo=vercel&logoColor=white" />
+  <a href="https://ermias-dev.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
 
@@ -240,9 +243,5 @@ Interested in meaningful collaborations, innovative projects, and opportunities 
 </p>
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Haabmikaa/Haabmikaa/main/assets/footer.svg"
-    width="100%"
-    alt="Ermias Nigussie - Footer"
-  />
+  <img src="https://raw.githubusercontent.com/Haabmikaa/Haabmikaa/main/footer.svg" width="100%" alt="Ermias Nigussie Footer"/>
 </p>
