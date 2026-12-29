@@ -86,17 +86,96 @@ Developing practical applications and exploring backend systems, programming fun
 </table>
 
 ---
-
-## GITHUB ANALYTICS
+<h2>GITHUB ANALYTICS</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Haabmikaa&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&cache_seconds=1800" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haabmikaa&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&cache_seconds=1800" />
+  <a href="https://github.com/Haabmikaa">
+    <img width="49%"
+      src="https://github-stats-extended.vercel.app/api?username=Haabmikaa&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF"
+      alt="Ermias GitHub Statistics"/>
+  </a>
+  <a href="https://github.com/Haabmikaa">
+    <img width="49%"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=Haabmikaa&layout=compact&langs_count=6&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9"
+      alt="Most Used Programming Languages"/>
+  </a>
 </p>
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Haabmikaa&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" />
+  <img width="75%"
+    src="https://streak-stats.demolab.com?user=Haabmikaa&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E"
+    alt="GitHub Contribution Streak"/>
 </p>
+
+---
+
+<h2>FEATURED PROJECTS</h2>
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="22%">PROJECT</th>
+      <th width="53%">OVERVIEW</th>
+      <th width="25%">ACCESS</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td valign="top">
+        <b>01 / BALEMOUNT TG</b>
+      </td>
+      <td valign="top">
+        A digital Bale tourism guide designed to showcase
+        destinations and provide visitors with an engaging
+        way to explore the Bale region.
+      </td>
+      <td valign="middle">
+        <a href="https://balemount-tg.vercel.app/">
+          <img src="https://img.shields.io/badge/LIVE_DEMO-238636?style=for-the-badge&logo=vercel&logoColor=white"/>
+        </a>
+      </td>
+    </tr>
+
+    <tr>
+      <td valign="top">
+        <b>02 / BALE WILD</b>
+      </td>
+      <td valign="top">
+        Tourism and destination platform focused on
+        showcasing Bale National Park through an
+        immersive digital experience.
+      </td>
+      <td valign="middle">
+        <a href="https://ermias-dev.vercel.app/">
+          <img src="https://img.shields.io/badge/PORTFOLIO-7040C9?style=for-the-badge&logo=vercel&logoColor=white"/>
+        </a>
+      </td>
+    </tr>
+
+    <tr>
+      <td valign="top">
+        <b>03 / BOOK LIBRARY</b>
+      </td>
+      <td valign="top">
+        Library management project focused on
+        organizing and managing book collections.
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/Haabmikaa?tab=repositories">
+          <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<p align="center">
+  <a href="https://github.com/Haabmikaa?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
 
 ---
 
