@@ -32,28 +32,44 @@ My interests lie in designing and developing practical digital products, from in
 I value clean architecture, thoughtful engineering, continuous learning, and transforming ideas into functional products.
 
 ---
+## TECH STACK & DEVELOPMENT ENVIRONMENT
 
-## TECHNICAL EXPERTISE & SELECTED WORK
+\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+with+modern+technologies;Engineering+across+web+and+mobile;Exploring+the+future+of+software](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Building+with+modern+technologies;Engineering+across+web+and+mobile;Exploring+the+future+of+software)" alt="Animated technology introduction" /> \</p>
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+\<p align="center">   \<sub>LANGUAGES · FRAMEWORKS · INFRASTRUCTURE · DEVELOPMENT TOOLS\</sub> \</p>
 
-<h3>PROGRAMMING LANGUAGES</h3>
+\<table width="100%"> \<tr> \<td width="50%" valign="top">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,dart&theme=dark" alt="Programming Languages"/>
+### Programming Languages
 
-<h3>FRAMEWORKS & DEVELOPMENT</h3>
+\<p> \<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,ts,dart,kotlin,php&theme=dark](https://skillicons.dev/icons?i=python,cpp,java,js,ts,dart,kotlin,php\&theme=dark)" /> \</p>
 
-<img src="https://skillicons.dev/icons?i=flutter,react,html,css&theme=dark" alt="Frameworks and Development"/>
+### Mobile Development
 
-<h3>TOOLS & ENVIRONMENT</h3>
+\<p> \<img src="[https://skillicons.dev/icons?i=flutter,androidstudio&theme=dark](https://skillicons.dev/icons?i=flutter,androidstudio\&theme=dark)" /> \</p>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Development Tools"/>
+### Frontend Development
 
-</td>
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind\&theme=dark)" /> \</p>
 
-<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
+
+### Backend & Database
+
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,laravel,firebase,mongodb,mysql,supabase&theme=dark](https://skillicons.dev/icons?i=nodejs,laravel,firebase,mongodb,mysql,supabase\&theme=dark)" /> \</p>
+
+### Development Tools
+
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,figma\&theme=dark)" /> \</p>
+
+### Operating Systems & Environment
+
+\<p> \<img src="[https://skillicons.dev/icons?i=linux,bash&theme=dark](https://skillicons.dev/icons?i=linux,bash\&theme=dark)" /> \</p>
+
+\</td> \</tr> \</table>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:161B22,50:1F6FEB,100:161B22&height=3&section=footer&width=100%](https://capsule-render.vercel.app/api?type=rect\&color=0:161B22,50:1F6FEB,100:161B22\&height=3\&section=footer\&width=100%)" width="100%" alt="Section divider" /> \</p>
+
 
 <h3>SELECTED PROJECTS</h3>
 
