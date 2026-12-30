@@ -15,7 +15,7 @@
   <a href="https://www.linkedin.com/in/ermias-nigussie-30260b352/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://ermias-dev.vercel.app/">
+  <a href="https://ermias-n.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-6C4CE3?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
