@@ -118,7 +118,7 @@ I value clean architecture, thoughtful engineering, continuous learning, and tra
 
 <tr>
 <td valign="top">
-<strong>01 / BALEMOUNT TG</strong>
+<strong>01 / BALEMOUNT TourGuide</strong>
 </td>
 <td valign="top">
 A digital Bale tourism guide designed to showcase destinations and provide visitors with an engaging way to explore the Bale region.
